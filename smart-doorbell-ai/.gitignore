@@ -1,0 +1,40 @@
+# ── Python ────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtual environments ──────────────────
+venv/
+env/
+.venv/
+.env/
+
+# ── Model files (generated — do NOT commit) ──
+model.xml
+model_labels.txt
+
+# ── Data / Logs ───────────────────────────
+data.csv
+
+# ── Training images (personal photos) ────
+# Uncomment the line below if you want to exclude training images from the repo
+# Training_images/
+
+# ── OS / Editor ───────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Jupyter ───────────────────────────────
+.ipynb_checkpoints/
+*.ipynb

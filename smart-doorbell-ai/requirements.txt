@@ -1,0 +1,16 @@
+# Smart Doorbell AI — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core computer vision (MUST be contrib version for LBPH recognizer)
+opencv-contrib-python>=4.8.0
+
+# ESP32 serial communication
+pyserial>=3.5
+
+# GUI log viewer
+pandas>=2.0.0
+
+# Note: 'opencv-python' alone is NOT sufficient.
+# If you have it installed, uninstall it first:
+#   pip uninstall opencv-python
+#   pip install opencv-contrib-python
